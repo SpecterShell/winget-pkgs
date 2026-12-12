@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: simion.Termic
-PackageVersion: 2.5.21
+PackageVersion: 2.5.22
 InstallerType: nullsoft
 Scope: user
 UpgradeBehavior: install
@@ -12,7 +12,7 @@ ProductCode: Termic
 ReleaseDate: 2026-12-12
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/simion/termic/releases/download/v2.5.21/Termic_2.5.21_x64-setup.exe
-  InstallerSha256: 42CF7CAF56FA90D7428BAACC372074DDE1F91B7CB3E3163CC0A9298EA9343389
+  InstallerUrl: https://github.com/simion/termic/releases/download/v2.5.22/Termic_2.5.22_x64-setup.exe
+  InstallerSha256: 00360851DA90586DA511465031EFAD756C9B0D6E28108D8B2AD180385E147F03
 ManifestType: installer
 ManifestVersion: 1.28.0
