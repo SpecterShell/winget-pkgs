@@ -11,16 +11,16 @@ ReleaseDate: 2026-12-12
 Installers:
 - Architecture: x64
   InstallerType: nullsoft
-  InstallerUrl: https://github.com/kukuvm/kuku-remote/releases/download/v0.1.8.0081/KuKu-Remote-windows-x64-setup.exe
-  InstallerSha256: C38D8A49A40069BD96A9F2E64EE0ECA67CE8E39BB598D2DD6C6B3EBB3AE6CBE2
+  InstallerUrl: https://github.com/kukuvm/kuku-remote/releases/download/v0.1.8.0082/KuKu-Remote-windows-x64-setup.exe
+  InstallerSha256: BB2E6CC361A97EFC81B9D72C13ADFB352751BC4EEDA4A75C92BF1D128F640158
   ProductCode: KuKu Remote
 - Architecture: x64
   InstallerType: wix
-  InstallerUrl: https://github.com/kukuvm/kuku-remote/releases/download/v0.1.8.0081/KuKu-Remote-windows-x64.msi
-  InstallerSha256: D7C94EAA2E6F8FE11EAA8B9EBE23DF58DD36639A20D350DBD266B40AC85FC496
+  InstallerUrl: https://github.com/kukuvm/kuku-remote/releases/download/v0.1.8.0082/KuKu-Remote-windows-x64.msi
+  InstallerSha256: 1D9E47FBEC4ABF1BFE9B4692910DB5DA961F8A937771A6C0D22A81B64631DA75
   InstallerSwitches:
     InstallLocation: INSTALLDIR="<INSTALLPATH>"
-  ProductCode: '{633F50DB-B8A7-4C7E-82F4-8660C77A149D}'
+  ProductCode: '{71001A45-968E-46FE-955C-BB7AA645F9A1}'
   AppsAndFeaturesEntries:
   - UpgradeCode: '{F7E89841-BA2D-5470-97BC-26A5966B33EF}'
 ManifestType: installer
