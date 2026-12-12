@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: GXSZone.ClipboardX
-PackageVersion: 0.8.8
+PackageVersion: 0.8.9
 InstallerType: nullsoft
 Scope: user
 ProductCode: ClipboardX
@@ -11,7 +11,7 @@ InstallationMetadata:
   DefaultInstallLocation: '%LocalAppData%\Programs\ClipboardX'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/GXSZone/ClipboardX/releases/download/v0.8.8/clipboardx-windows-x86_64-setup.exe
-  InstallerSha256: C72116AE73B340EAFF7919675D4CF06A83ABA5C2AE3200A4F550A2F9F86560C6
+  InstallerUrl: https://github.com/GXSZone/ClipboardX/releases/download/v0.8.9/clipboardx-windows-x86_64-setup.exe
+  InstallerSha256: 0C1DD6CB228AE2DF48937DEB4BCC59FCE78D7302A213CC7FE86A9DC993D40FAA
 ManifestType: installer
 ManifestVersion: 1.28.0
