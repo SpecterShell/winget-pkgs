@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: MonorepoLabs.Dray
-PackageVersion: 0.30.0
+PackageVersion: 0.30.1
 InstallerType: zip
 NestedInstallerType: portable
 NestedInstallerFiles:
@@ -10,11 +10,11 @@ NestedInstallerFiles:
   PortableCommandAlias: dray
 Commands:
 - dray
-ReleaseDate: 2026-12-11
+ReleaseDate: 2026-12-12
 ArchiveBinariesDependOnPath: true
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/monorepo-labs/dray/releases/download/cli-v0.30.0/dray-x86_64-pc-windows-msvc.zip
-  InstallerSha256: F06EF7FB3B2DDA0AE105AB907B762A6A7DE99532E877366CB7D66100D66DE31D
+  InstallerUrl: https://github.com/monorepo-labs/dray/releases/download/cli-v0.30.1/dray-x86_64-pc-windows-msvc.zip
+  InstallerSha256: CBEA001738F978A66089E26657FB10247ECB165BE9E12D48F648130D5CE25AB2
 ManifestType: installer
 ManifestVersion: 1.28.0
