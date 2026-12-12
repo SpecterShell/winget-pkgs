@@ -5,6 +5,7 @@ PackageIdentifier: OpenAcousticDevices.AudioMothLiveApp
 PackageVersion: 1.1.5
 PackageLocale: en-GB
 Publisher: openacousticdevices.info
+PublisherUrl: https://www.openacousticdevices.info/
 PackageName: AudioMoth Live App
 PackageUrl: https://www.openacousticdevices.info/live
 License: MIT
