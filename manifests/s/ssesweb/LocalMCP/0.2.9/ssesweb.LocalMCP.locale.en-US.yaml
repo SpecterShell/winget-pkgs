@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
 
 PackageIdentifier: ssesweb.LocalMCP
-PackageVersion: 0.2.8
+PackageVersion: 0.2.9
 PackageLocale: en-US
 ShortDescription: One-click open-source desktop bridge connecting your PC to cloud Gemini and ChatGPT.
 Description: |-
@@ -22,10 +22,10 @@ Tags:
 - multi-agent
 - programming
 ReleaseNotes: |-
-  - Web Workbench & Desktop 64px Modular Grid: unified 64px modular sizing and >=13px font floor across the Web Workbench and desktop Connect/Settings/About views, added hover/scroll anti-jitter freeze, project-anchored ordering, inline session rename/copy, custom device icon crop/compression, macOS trilingual 3-menu bar, /assets/* migration, and a unified 404 page
-  - MCP Tool Upgrade & Safety Guards: promoted self_update to localmcp_info (removed legacy alias; added status/stats/report_issue with secret redaction), added key-free sessionUrl and sessionUrlTemplate across agent tools, added default large-directory filtering (filterDirs) and Linux locate truncation fallback (#15) plus #16 black-gold favicons, and calibrated all 30 tool schemas with strict validation and destructive file guards
-  - Multi-Agent Quotas & Session Self-Healing: added trilingual engine/quota localization plus direct Antigravity ConnectRPC and DSH official/third-party (cc-switch compatible) quota collection, fixed Antigravity ask_question cards, effort fallback, stop/cancel, ghost-shell healing with Codex/WorkBuddy SQLite preservation, and tiered tail reading with Gzip acceleration
-  - Tunnel, Loopback Probe & Governance Hardening: switched 127.0.0.1/health probing to proxy-bypassing node:http (agent: false) with a 15s startup budget and server-log tail diagnostics, fixed CF named-tunnel http2 preference resets and concurrent update download cancellation, and introduced tiered .githooks 5-domain doc-read sentinel gates
+  - 47+ ACP Agent Ecosystem & Collaboration Presets: expanded catalog to 47+ ACP-compatible clients over persistent bidirectional JSON-RPC with busy-turn queueing, approval inbox notices, /handoff /advisor /committee presets, and native ZCode app-server session/auth support without macOS Dock bounce
+  - Interactive Terminal Canvas, 8px Magnetic Dual-Pane Alignment & Speedups: replaced the bottom form input with a direct-focus terminal canvas (blinking cursor, extended ANSI/CR rendering, server Tab completion, Ctrl+D EOF, and mobile quick-keys), unified 8px resizer rail with bilateral 416px alignment, fixed SSE stalls, added single-RTT boot and per-family model/effort pickers
+  - OAuth Multi-Instance Persistence, Instance Isolation & Anti-Hijack Tunnel Leases: fixed oauth-clients.json / mcp-sessions.json overwrite races with HMAC single-use codes across restarts and strict redirect_uri checks; added --profile / --new-instance / Ctrl isolation (distinct deviceId, port, and state dirs), owner-aware port conflict fallback, and cross-instance leases preventing fixed-tunnel hijacking
+  - Built-in Tailscale Funnel & 10x Fast Cross-Platform Updater: added Tailscale Funnel with paginated 2-row provider grid and macOS quarantine detection, upgraded Windows O(1) swap and macOS in-process pre-staging with re-entry mutex, plus dual-theme macOS update HUD polish
 Documentations:
 - DocumentLabel: Agent auto-setup
   DocumentUrl: https://github.com/ssesweb/local-mcp/blob/HEAD/docs/AGENT_SETUP.md
