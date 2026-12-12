@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: wesmar.WSA-Next
-PackageVersion: 0.4.0
+PackageVersion: 0.4.2
 PackageLocale: en-US
 Publisher: Marek Wesolowski - wesmar
 PublisherUrl: https://kvc.pl/
@@ -43,10 +43,8 @@ Tags:
 - windows-subsystem-for-android
 - wsa
 ReleaseNotes: |-
-  - Screen lock for Android - discussion #172, asked for by @robster2001. The image declares a secure lock screen, the Windows Hello bridge tells Android when Windows locks and unlocks, and Android's lock screen follows it. After a start Android always asks for the PIN first, like a phone after a restart. Keep the PIN safe: Android can't be unlocked without it. The help is in all 20 languages.
-  - Faster updates - #171, asked for by @mian196. Each component is unpacked while the next one downloads, the biggest unpack first, so the disk work hides behind the network. With the numbers from #171 (about 1.85 MB/s down) that works out to about 619 s instead of 763 s for a full install.
-  - Readable command-line help - WSA-Next.exe --help is grouped by topic, the commands are green, and the descriptions sit in their own column at any console width instead of wrapping from the left edge. Help › Command line in the app shows the same, in both themes.
-  - Smaller fixes - unplugging an NFC reader at the wrong moment no longer stops NFC until the next restart, MIFARE Ultralight C tags are recognized, and if saving a USB device's original driver record fails half way, the device can still be switched to WinUSB later.
+  - Ctrl+Shift+K works every time - issues #177 and #179, reported by @rbmagalhaes2 and @OS4NTzada. When a game opened, WsaClient sometimes brought its window to the front a moment before showing it, and the key mapper decided there was no Android app in front until you switched windows, so the shortcut did nothing. While WsaClient was busy, say with a heavy game starting, the key mapper could drop the game the same way. And holding the shortcut a little longer toggled the editor on every key repeat, so it flashed and ended open or closed by chance. Now it notices the window when it shows up, doesn't wait for WsaClient, and only the first press counts.
+  - Launch opens any app - discussion #150, asked for by @robster2001. Right-click an app in the apps panel › Use for the Launch button, or WSA-Next.exe launch-app <package>. A launcher such as Lawnchair works too: its home screen opens in a window and the apps started from it open in windows of their own. Leave Microsoft's home app as Android's default home app: a launcher set as the default runs without any window in WSA. WSA has no wallpaper, so the launcher's background is black. In all 20 languages.
 ReleaseNotesUrl: https://github.com/wesmar/wsa-next/releases/tag/latest
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
