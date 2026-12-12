@@ -8,6 +8,8 @@ NestedInstallerType: portable
 NestedInstallerFiles:
 - RelativeFilePath: garcon-v0.4.2-windows-x64.exe
   PortableCommandAlias: garcon
+Commands:
+- garcon
 ReleaseDate: 2026-11-22
 Installers:
 - Architecture: x64

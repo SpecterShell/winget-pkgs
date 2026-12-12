@@ -5,6 +5,7 @@ PackageIdentifier: cfal.Garcon
 PackageVersion: 0.4.2
 PackageLocale: en-US
 Publisher: cfal
+PublisherUrl: https://github.com/cfal
 Author: Alex Lau
 PackageName: Garcon
 PackageUrl: https://trygarcon.com
