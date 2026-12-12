@@ -1,0 +1,32 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: AnywhereLabs.DSHDesktop
+PackageVersion: 2.0.26-next
+PackageLocale: en-US
+ShortDescription: A community-maintained desktop client for DeepSeek Harness; it is not an official DeepSeek product.
+Description: DSH Desktop is a community-maintained desktop client for DeepSeek Harness. It is an Electron desktop shell and is not an official DeepSeek product.
+Tags:
+- ai
+- deepseek
+- deepseek-harness
+- dsh
+- large-language-model
+- llm
+ReleaseNotes: |-
+  This Next release adds built-in Fenno, ModelGo, and Qiniu Cloud model providers and polishes sidebar and plugin presentation to keep the workspace clean out of the box.
+  DSH NEXT is a community-maintained open-source project and is not an official DeepSeek product.
+  Upstream release: DeepSeek Harness v0.2.3-alpha.4.
+  New & Improved
+  - Built-in Fenno, ModelGo, and Qiniu Cloud model providers: Adds ready-to-use provider entries for Fenno, ModelGo, and Qiniu Cloud directly in model settings—enter your API key with no manual endpoint setup.
+  - Sidebar & plugin UX polish: Refines sidebar and plugin presentation to keep the workspace clean by default with smoother layout and interactions.
+  Usage notes
+  - Quit the previous version and back up ~/.dsh (or use Back up in Settings → Desktop settings) before installing. Verify your usual plugins and workflows afterward.
+  - Before managing plugins for the desktop Profile from the bundled terminal, launch Desktop to initialize that Profile.
+  - When upgrading from 2.0.17-next or earlier, download and install manually; on macOS pick arm64 or x64 matching your CPU.
+  - The Office skills install the bundled runtime under ~/.dsh/dsh-runtimes/dsh-next-primary-runtime on first use, requiring additional disk space.
+  - Shares ~/.dsh with legacy Stable by default; Profiles do not isolate sessions, accounts, or credentials within that home.
+  - Change the data directory in Settings → Desktop settings or the recovery assistant, or set DSH_DESKTOP_NEXT_HOME to an absolute path (an in-app choice takes precedence over the environment variable); this does not isolate AA’s default shared sign-in and device-binding state.
+  Full changelog · Project website
+ManifestType: locale
+ManifestVersion: 1.28.0
