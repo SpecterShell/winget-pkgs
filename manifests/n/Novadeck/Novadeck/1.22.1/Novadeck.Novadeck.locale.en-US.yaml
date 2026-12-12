@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Novadeck.Novadeck
-PackageVersion: 1.21.2
+PackageVersion: 1.22.1
 PackageLocale: en-US
 Publisher: mzpkdev
 PublisherUrl: https://mzpk.dev/
@@ -32,21 +32,17 @@ Tags:
 - programming
 ReleaseNotes: |-
   Highlights
-  - Answer from the tab: A tab's ?, ! or done mark opens its Inbox entry beside it. (#1565)
+  - Codex 0.177.3 support: Questions and goals from Codex 0.177.3 are read correctly. (#1596)
   What's new
   Agents
-  - Commands like claude --version or codex login no longer show as the agent starting in that terminal. (#1572)
-  Inbox & notifications
-  - A tab's ?, ! or done mark opens its Inbox entry beside the tab, so you answer without leaving Terminals. (#1565)
-  Projects & pins
-  - On a phone or narrow window, pinned projects move from their bar into the project switcher, listed first. (#1569)
+  - Novadeck works with Codex 0.177.3 and reads its questions and goals. (#1596)
   Fixes & speedups
-  - The Worktrees panel lists a tracked checkout even when git is slow or fails on its first read. (#1562)
+  - A tooltip closes shortly after the pointer moves off its button, even one the keyboard opened. (#1576)
   All commits
   Compare on GitHub
-  1.21.2 (2026-12-10)
+  1.22.1 (2026-12-12)
   Bug Fixes
-  - runner: an agent's command that starts no session, as claude --version, no longer reads as the agent starting (#1572) (fa50de7)
-ReleaseNotesUrl: https://github.com/novadeck-org/novadeck/releases/tag/v1.21.2
+  - codex: read Codex 0.177.3's namespaced question and goal tools, and move the harness pins to their newest releases (#1596) (1f4fc43)
+ReleaseNotesUrl: https://github.com/novadeck-org/novadeck/releases/tag/v1.22.1
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
