@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: awoaCrim.AnonHub
-PackageVersion: 0.1.28
+PackageVersion: 0.1.29
 PackageLocale: zh-CN
 Publisher: AnonHub
 PublisherUrl: https://github.com/awoaCrim
@@ -32,11 +32,9 @@ Tags:
 - 角色扮演
 - 长期记忆
 ReleaseNotes: |-
-  新功能
-  - 读取网页时可带上要找的内容，只返回相关段落而非整页
   修复
-  - 后台任务超时或结果派生的任务不再被拒，按原任务发起人授权
-  - 超过 3.5 MiB 的图片会先缩小再交给模型，整页截图不再报错
-ReleaseNotesUrl: https://github.com/awoaCrim/AnonHub/releases/tag/v0.1.28
+  - 停下或待续的后台任务续做时不再被全部拒绝
+  - 工作目录内的绝对路径可直接用于文件工具
+ReleaseNotesUrl: https://github.com/awoaCrim/AnonHub/releases/tag/v0.1.29
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
