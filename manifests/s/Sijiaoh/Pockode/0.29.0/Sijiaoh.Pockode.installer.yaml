@@ -1,0 +1,15 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Sijiaoh.Pockode
+PackageVersion: 0.29.0
+InstallerType: portable
+Commands:
+- pockode
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sijiaoh/pockode/releases/download/v0.29.0/pockode-windows-amd64.exe
+  InstallerSha256: 3027DA3FE59E8E9E9AA7B24C627E40A23709D91D32D55CE6102123BAE6BAF1EB
+ManifestType: installer
+ManifestVersion: 1.28.0
