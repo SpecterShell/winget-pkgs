@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: margbug01.MyDouyin
-PackageVersion: 0.3.9
+PackageVersion: 0.3.10
 InstallerType: nullsoft
 Scope: user
 ProductCode: dev.margbug.mydouyin
@@ -11,7 +11,7 @@ InstallationMetadata:
   DefaultInstallLocation: '%LocalAppData%\Programs\MyDouyin'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/margbug01/MyDouyin/releases/download/v0.3.9/mydouyin-setup-0.3.9-amd64.exe
-  InstallerSha256: A62E7AC48453ED7C33864D1C8F2629F2AD1F65D47BBE451AFD545E0B487E2D5F
+  InstallerUrl: https://github.com/margbug01/MyDouyin/releases/download/v0.3.10/mydouyin-setup-0.3.10-amd64.exe
+  InstallerSha256: B7E100ADFE482CC75AB8CBA81DC5229183FFE282A59C921700E9F8BD13831F52
 ManifestType: installer
 ManifestVersion: 1.28.0
