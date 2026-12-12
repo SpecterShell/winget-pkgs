@@ -1,0 +1,17 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: 6m44yq5zq8Create.LuminaStock
+PackageVersion: 1.4.3
+InstallerType: nullsoft
+Scope: user
+InstallerSwitches:
+  Upgrade: --updated
+ProductCode: 6a1b1a45-9b11-5d86-9dbe-8b5b2327ce83
+ReleaseDate: 2026-12-09
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/6m44yq5zq8-create/LuminaStock/releases/download/v1.4.3/LuminaStock-Setup-1.4.3.exe
+  InstallerSha256: c146b1f2e35645694197035bc04c51ccca1a14a89db7352bb8b6175d5010fdfa
+ManifestType: installer
+ManifestVersion: 1.28.0
