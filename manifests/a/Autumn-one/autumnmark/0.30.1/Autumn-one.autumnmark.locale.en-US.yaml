@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Autumn-one.autumnmark
-PackageVersion: 0.30.0
+PackageVersion: 0.30.1
 PackageLocale: en-US
 Publisher: Jocs
 PublisherUrl: https://github.com/Autumn-one
@@ -25,16 +25,14 @@ Tags:
 - notes
 ReleaseNotes: |-
   What’s new
-  - Open Convert images and videos for a document or folder. Use the Image storage tab to choose Base64, compact embedding, local relative paths or hosted images. Use Image format to convert still images to PNG, JPEG or WebP.
-  - Save image files beside each Markdown document, including in a folder named after the document. Move that folder with your note to keep the relative links working.
-  - Upload embedded and local images through PicGo or a custom upload script. Review the image count before confirming. Existing web links and references to images that fail to upload stay unchanged.
-  - Convert mixed image sources to one embedding format and optionally embed linked videos as Base64.
+  - Tab now follows Preferences → Editor → Tab key input in source and split views. Choose one to four spaces or a tab character. Changes take effect immediately, including when you indent selected lines. #44
+  - Shift+Tab and Ctrl+[ (Cmd+[ on macOS) remove one leading tab or up to one level of spaces. They preserve the remaining indentation, full-width spaces and non-breaking spaces.
   First installation of the independent version
   If you use AutumnMark 0.24.8 or earlier, download the new installer below. On Windows, uninstall the old AutumnMark first and keep its settings when prompted. The current version uses its own settings directory and can coexist with MarkText.
   从 0.24.8 或更早版本升级时，请在下方下载安装包。Windows 用户请先卸载旧版 AutumnMark，并在提示时保留设置。新版使用独立的设置目录，可以与 MarkText 共存。
   ⚠️ Note for macOS users
   Builds are unsigned (no Apple Developer ID). After dragging AutumnMark into Applications, clear the quarantine flag once:
   xattr -d com.apple.quarantine /Applications/AutumnMark.app
-ReleaseNotesUrl: https://github.com/Autumn-one/autumnmark/releases/tag/v0.30.0
+ReleaseNotesUrl: https://github.com/Autumn-one/autumnmark/releases/tag/v0.30.1
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
