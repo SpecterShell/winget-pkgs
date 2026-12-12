@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Autumn-one.autumnmark
-PackageVersion: 0.29.1
+PackageVersion: 0.29.2
 PackageLocale: en-US
 Publisher: Jocs
 PublisherUrl: https://github.com/Autumn-one
@@ -25,15 +25,16 @@ Tags:
 - notes
 ReleaseNotes: |-
   What’s new
-  - Follow the text as you drag the scrollbar through a large document. Changing direction or releasing the scrollbar takes you to the latest position.
-  - Scroll smoothly within long paragraphs and through the final screen of a document. Source and split views also keep the latest position while new content loads.
-  - Cancel a slow jump even when the target paragraph is already visible and the editor is still loading the rest of the screen.
+  - Keep your place when scrolling quickly or reversing direction in long lists, wide tables and code blocks.
+  - Scroll through notes with reference links with fewer pauses. Unchanged links stay on screen as their definitions move in and out of view.
+  - Reduce repeated work in source and split views while keeping line numbers and active-line highlighting in sync with the text.
+  - Restore column widths correctly when undoing or redoing a table column change.
   First installation of the independent version
   If you use AutumnMark 0.24.8 or earlier, download the new installer below. On Windows, uninstall the old AutumnMark first and keep its settings when prompted. The current version uses its own settings directory and can coexist with MarkText.
   从 0.24.8 或更早版本升级时，请在下方下载安装包。Windows 用户请先卸载旧版 AutumnMark，并在提示时保留设置。新版使用独立的设置目录，可以与 MarkText 共存。
   ⚠️ Note for macOS users
   Builds are unsigned (no Apple Developer ID). After dragging AutumnMark into Applications, clear the quarantine flag once:
   xattr -d com.apple.quarantine /Applications/AutumnMark.app
-ReleaseNotesUrl: https://github.com/Autumn-one/autumnmark/releases/tag/v0.29.1
+ReleaseNotesUrl: https://github.com/Autumn-one/autumnmark/releases/tag/v0.29.2
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0

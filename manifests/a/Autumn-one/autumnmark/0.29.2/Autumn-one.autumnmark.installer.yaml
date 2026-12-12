@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Autumn-one.autumnmark
-PackageVersion: 0.29.1
+PackageVersion: 0.29.2
 InstallerType: nullsoft
 Scope: user
 FileExtensions:
@@ -19,7 +19,7 @@ InstallationMetadata:
   DefaultInstallLocation: '%LocalAppData%\Programs\autumnmark-editor'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/Autumn-one/autumnmark/releases/download/v0.29.1/autumnmark-win-x64-0.29.1-setup.exe
-  InstallerSha256: 61A27C63A29CA605F0BAFA36FD49C4024A390CC39D2D60361C5D774D4AF25A28
+  InstallerUrl: https://github.com/Autumn-one/autumnmark/releases/download/v0.29.2/autumnmark-win-x64-0.29.2-setup.exe
+  InstallerSha256: B4D4519E636243688B52DE47D1F90F009B725BB8C0F546502F501C4A55A724AD
 ManifestType: installer
 ManifestVersion: 1.28.0
