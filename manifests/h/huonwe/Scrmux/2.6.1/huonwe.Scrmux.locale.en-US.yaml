@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: huonwe.Scrmux
-PackageVersion: 2.6.0
+PackageVersion: 2.6.1
 PackageLocale: en-US
 Publisher: huonwe
 PublisherUrl: https://github.com/huonwe
@@ -33,16 +33,8 @@ Tags:
 - streaming
 - super-resolution
 ReleaseNotes: |-
-  What's New
-  - Improvement: support key modifier
-  - Improvement: MCP prompt correction
-  - Fix: drag unexpected release
-  - New: Plugin store, and loading overlay!
-  - New: Android Web Terminal
-
-  Contact to the author directly:
-  Join the Discord
-  体验反馈交流 qq 群：1085570663
-ReleaseNotesUrl: https://github.com/huonwe/scrmux/releases/tag/v2.6.0
+  - Move OCR translation config to plugin configuration
+  - Add a built-in plugin that allows you custom the order of buttons
+ReleaseNotesUrl: https://github.com/huonwe/scrmux/releases/tag/v2.6.1
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
