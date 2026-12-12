@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: s0ng1v.Octans
-PackageVersion: 2.1.7
+PackageVersion: 2.1.8
 InstallerType: inno
 Scope: user
 ProductCode: '{8E9A3F21-4B6C-4D7E-9A12-5C8F0E3B7D41}_is1'
@@ -11,7 +11,7 @@ InstallationMetadata:
   DefaultInstallLocation: '%LocalAppData%\Programs\Octans'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/s0ng1v/Octans/releases/download/v2.1.7/Octans-Setup-v2.1.7.exe
-  InstallerSha256: 276C17B93D9BFD6DCA04AD42ED8883D6C57291E2C7F8E5F9FDAD458E95FA51EE
+  InstallerUrl: https://github.com/s0ng1v/Octans/releases/download/v2.1.8/Octans-Setup-v2.1.8.exe
+  InstallerSha256: EB7B767C52E4B46AB66DC43961DF556481447AE101C178305198AEA50F3EA323
 ManifestType: installer
 ManifestVersion: 1.28.0
