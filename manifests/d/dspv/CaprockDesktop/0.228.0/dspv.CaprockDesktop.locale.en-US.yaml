@@ -1,0 +1,67 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: dspv.CaprockDesktop
+PackageVersion: 0.228.0
+PackageLocale: en-US
+Publisher: caprock
+PublisherUrl: https://caprock.dev/
+PublisherSupportUrl: https://github.com/dspv/caprock/issues
+PrivacyUrl: https://caprock.dev/privacy/
+Author: Cybrix, LLC
+PackageName: Caprock
+PackageUrl: https://github.com/dspv/caprock
+License: Apache-2.0
+LicenseUrl: https://github.com/dspv/caprock/blob/HEAD/LICENSE
+Copyright: Copyright 2026 Dmitriy Solodukha
+ShortDescription: Desktop app that runs and tracks every Claude Code, Codex, OpenCode and Gemini CLI session on your machine.
+Description: |-
+  Caprock is a free, open-source desktop app for macOS, Windows and Linux that runs and tracks every Claude Code, Codex, OpenCode and Gemini CLI session on your machine in one place: agents side by side in tabs, spend per repository against your plan limits, a searchable history of every session, and your agents from your phone.
+
+  Nothing waits on you unseen. Sessions stuck on a permission prompt come first, and for the ones Caprock started you can answer yes or no from the card, a notification, the menu bar or your phone. A notification carries the approve action only when it shows the whole request.
+
+  - Every agent in a real terminal tab: Claude Code, Codex, OpenCode and Gemini CLI in tabs and split panes, per project and per git worktree, with a shell beside them. Sessions you start in your own terminal show up too.
+  - What each repository costs, and how close the limit is: every turn priced at API list prices, per repository and per service in a monorepo, with your Claude and Codex plan windows beside it and a warning before you hit the limit.
+  - Your history, kept: every session stays searchable after Claude Code's 30-day cleanup deletes the transcript, including what the agent wrote.
+  - Runaway agents caught: loop alerts on repeated tool calls, and an opt-in task runner for Claude Code that calls a task done only when your own test commands pass.
+  - Your agents can ask it: caprock mcp lets Claude Code, Codex or any MCP client read 2nd Brain, past sessions and what they wrote, cost and CI, read-only.
+  - On your phone, from anywhere: pair once with a QR code; an encrypted relay carries only ciphertext.
+
+  The pipeline shows each repository's pull requests with every check per job and operating system, how long they took and what the agents spent on them. One SQLite file on your disk, loopback only: no account, no cloud, no telemetry.
+Tags:
+- agent
+- agent-team
+- agentic
+- ai
+- chatbot
+- code
+- coding
+- large-language-model
+- llm
+- multi-agent
+- programming
+ReleaseNotes: |-
+  Added
+  - team: one developer's computers count as one person on a Caprock Teams
+    server. The first caprock team join makes a random person code (no name or
+    email in it); join your other computers with caprock team join --same-as <code> <server> or by adding &person=<code> to the join link.
+    caprock team status and Settings → Teams show the code, and caprock team leave removes it. Teams contract 1.3; older servers ignore the code.
+  - cli: caprock team on a computer that has joined no server now also says
+    where one comes from: you can run your own, free for up to 5 developers, with
+    a link to the Teams page. A computer that has joined a server does not see it.
+  Fixed
+  - relay: when a computer's room on the hosted relay stops answering, the
+    relay now says so within 5 seconds (a 503 both the computer and the phone
+    retry within seconds) instead of leaving them on a connection that hangs for a
+    minute or more, and closes any answer that comes too late. It also logs
+    those failures, with the reason and timing only — no computer id and
+    nothing of what it carries. This takes effect when the hosted relay is
+    deployed.
+ReleaseNotesUrl: https://github.com/dspv/caprock/releases/tag/v0.228.0
+Documentations:
+- DocumentLabel: Docs
+  DocumentUrl: https://caprock.dev/docs/
+- DocumentLabel: Changelog
+  DocumentUrl: https://caprock.dev/changelog/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
