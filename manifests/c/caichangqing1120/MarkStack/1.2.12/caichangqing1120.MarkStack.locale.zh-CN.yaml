@@ -1,0 +1,26 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: caichangqing1120.MarkStack
+PackageVersion: 1.2.12
+PackageLocale: zh-CN
+ShortDescription: 中文优先、中英双语的本地优先原生 Markdown 编辑器。
+Description: |-
+  墨栈（MarkStack）是一款面向 macOS、Windows 和 Linux 的本地优先原生 Markdown 编辑器，基于 Go 与 Viva 构建。不依赖 Electron 或 WebView、无需云端账号、零遥测上报，磁盘上的每一个 .md 文件始终保持原文逐字节无损。
+  核心亮点：逐字节保留 Markdown 原文（含 UTF-8 BOM 与 CRLF/LF 行尾）、面向出版级排版的中文标点压缩与中日韩文字与西文间距、实时渲染预览、大纲与命令面板、图片与附件管理、PDF / DOCX / HTML 以及微信公众号、知乎一键发布，以及由你自行配置的 AI、备份同步与图床等可选能力。
+  隐私与本地诊断：除非你主动检查更新或使用自己配置的提供方，墨栈不会向任何服务器上报；轻量的匿名使用计数保存在本地，崩溃报告会隐去本地用户名与主目录，只记录 panic 类型、调用栈与最近的操作编号，绝不记录文档正文。
+Tags:
+- markdown
+- 中日韩文字
+- 写作
+- 双语
+- 排版
+- 本地优先
+- 编辑器
+ReleaseNotes: |-
+  - 备份与同步提示修复：配置目录已存在但尚无 sync.json 或密钥文件时，按未配置状态处理；保留损坏文件及不安全路径的真实错误，使用明确的错误／警告图标与颜色。设置保存、安装终端命令等成功提示约 2.4 秒后消失。
+  - 快捷生成加密口令：使用系统安全随机源生成口令，在弹窗中完整展示并提供复制、使用和取消。复制使用敏感剪贴板；确认使用只填入密码框，点击保存才持久化。提示口令丢失无法解密、旧备份仍需原口令，取消或 Esc 不覆盖原输入。
+  - 本地 CLI 凭据说明：明确 Codex 等本地 CLI 自行管理登录，无需应用 API Key；修正 API/MCP 凭据保存说明，补齐五语种文案并更新 README 与界面截图。
+ReleaseNotesUrl: https://github.com/caichangqing1120/markstack/blob/HEAD/CHANGELOG.md#v1212
+ManifestType: locale
+ManifestVersion: 1.28.0
