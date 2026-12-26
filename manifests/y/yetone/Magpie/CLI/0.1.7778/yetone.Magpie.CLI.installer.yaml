@@ -1,0 +1,18 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: yetone.Magpie.CLI
+PackageVersion: 0.1.7778
+InstallerType: portable
+Commands:
+- magpie
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/yetone/magpie/releases/download/v0.1.7778/magpie-cli-windows-amd64.exe
+  InstallerSha256: B8734CA986A046E8C40CA586B76CE1F918C5D535827619D8EE36274366BBA5E7
+- Architecture: arm64
+  InstallerUrl: https://github.com/yetone/magpie/releases/download/v0.1.7778/magpie-cli-windows-arm64.exe
+  InstallerSha256: 03D9B6EA02ABD4521E4CFD13F19B0EF274BEF79BD5C529A8CEA69EC908DDCD1F
+ManifestType: installer
+ManifestVersion: 1.28.0
