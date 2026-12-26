@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: forkrail.forkrail
-PackageVersion: 0.3.0
+PackageVersion: 0.4.0
 InstallerType: zip
 NestedInstallerType: portable
 NestedInstallerFiles:
@@ -12,10 +12,10 @@ Commands:
 ReleaseDate: 2026-12-26
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/forkrail/forkrail/releases/download/v0.3.0/forkrail-x86_64-pc-windows-gnu.zip
-  InstallerSha256: 71D18C5DEA585C6EC67F9ED97B093FF104FC05A65AD87568E45114D6AD18E4CA
+  InstallerUrl: https://github.com/forkrail/forkrail/releases/download/v0.4.0/forkrail-x86_64-pc-windows-gnu.zip
+  InstallerSha256: 0183C048666825278A6787B82AD92F5142B56E13F9E48E357A8AD259F96FAFB6
 - Architecture: arm64
-  InstallerUrl: https://github.com/forkrail/forkrail/releases/download/v0.3.0/forkrail-aarch64-pc-windows-gnullvm.zip
-  InstallerSha256: C68CFF3B554A072086A37A8E8090B4F824EC7D873031AE0A4DFC31F52B0EB2CE
+  InstallerUrl: https://github.com/forkrail/forkrail/releases/download/v0.4.0/forkrail-aarch64-pc-windows-gnullvm.zip
+  InstallerSha256: 716A70D30B4949A37828D44686ADED1C9BF0FC7AC3CF49CEBC09F04779BACB66
 ManifestType: installer
 ManifestVersion: 1.28.0
