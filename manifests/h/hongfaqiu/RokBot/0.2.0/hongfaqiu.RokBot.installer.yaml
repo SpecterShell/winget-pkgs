@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: hongfaqiu.RokBot
-PackageVersion: 0.1.31
+PackageVersion: 0.2.0
 InstallerType: nullsoft
 Protocols:
 - rokbot
@@ -12,16 +12,16 @@ ReleaseDate: 2026-12-26
 Installers:
 - Architecture: x64
   Scope: user
-  InstallerUrl: https://github.com/hongfaqiu/rokbot/releases/download/v0.1.31/RokBot-win-x64-v0.1.31-setup.exe
-  InstallerSha256: 5E70676E6FE8D57E7A8BC10F37AC9B7FD790FAD9E6415331451571F091582F2A
+  InstallerUrl: https://github.com/hongfaqiu/rokbot/releases/download/v0.2.0/RokBot-win-x64-v0.2.0-setup.exe
+  InstallerSha256: CF989D3C8CF4011A54DD442FAACF72705134AB278B5911AA6618E5E480CCDB27
   InstallerSwitches:
     Custom: /CurrentUser
   InstallationMetadata:
     DefaultInstallLocation: '%LocalAppData%\Programs\RokBot'
 - Architecture: x64
   Scope: machine
-  InstallerUrl: https://github.com/hongfaqiu/rokbot/releases/download/v0.1.31/RokBot-win-x64-v0.1.31-setup.exe
-  InstallerSha256: 5E70676E6FE8D57E7A8BC10F37AC9B7FD790FAD9E6415331451571F091582F2A
+  InstallerUrl: https://github.com/hongfaqiu/rokbot/releases/download/v0.2.0/RokBot-win-x64-v0.2.0-setup.exe
+  InstallerSha256: CF989D3C8CF4011A54DD442FAACF72705134AB278B5911AA6618E5E480CCDB27
   InstallerSwitches:
     Custom: /AllUsers
   InstallationMetadata:
