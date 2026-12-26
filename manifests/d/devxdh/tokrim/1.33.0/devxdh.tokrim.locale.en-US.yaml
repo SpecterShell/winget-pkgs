@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: devxdh.tokrim
-PackageVersion: 1.32.1
+PackageVersion: 1.33.0
 PackageLocale: en-US
 Publisher: devxdh
 PublisherUrl: https://github.com/devxdh
@@ -29,15 +29,13 @@ Tags:
 - terminal
 - token-optimization
 ReleaseNotes: |-
-  1.32.1 (2026-12-26)
-  Bug Fixes
-  - opencode: support opencode 2.x plugin api (#179) (979ef28)
+  1.33.0 (2026-12-26)
+  Features
+  - hooks: add silent antigravity post-tool compaction, edit-invalidated dedup, and hard json/diff caps (#184) (90cd0cb)
   What's Changed
-  - fix(opencode): support opencode 2.x plugin api by @ServaboFidem in https://github.com/devxdh/tokrim/pull/179
-  - chore(main): release 1.32.1 by @devxdh in https://github.com/devxdh/tokrim/pull/183
-  New Contributors
-  - @ServaboFidem made their first contribution in https://github.com/devxdh/tokrim/pull/179
-  Full Changelog: https://github.com/devxdh/tokrim/compare/v1.32.0...v1.32.1
-ReleaseNotesUrl: https://github.com/devxdh/tokrim/releases/tag/v1.32.1
+  - feat(hooks): add silent antigravity post-tool compaction, edit-invalidated dedup, and hard json/diff caps by @devxdh in https://github.com/devxdh/tokrim/pull/184
+  - chore(main): release 1.33.0 by @devxdh in https://github.com/devxdh/tokrim/pull/185
+  Full Changelog: https://github.com/devxdh/tokrim/compare/v1.32.1...v1.33.0
+ReleaseNotesUrl: https://github.com/devxdh/tokrim/releases/tag/v1.33.0
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
