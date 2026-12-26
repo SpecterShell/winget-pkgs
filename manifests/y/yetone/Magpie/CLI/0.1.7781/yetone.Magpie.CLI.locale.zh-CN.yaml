@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
 
 PackageIdentifier: yetone.Magpie.CLI
-PackageVersion: 0.1.7576
+PackageVersion: 0.1.7781
 PackageLocale: zh-CN
 ShortDescription: 为你的所有 Agent 统一选模型 - magpie 的纯命令行版本。
 Description: |-
@@ -16,8 +16,8 @@ Tags:
 - 路由
 ReleaseNotes: |-
   错误修复
-  资源库
-  - 插件钩子参数现在会被保留，而不是被丢弃到一个裸 shell（#6682）。
+  设置
+  - Windows 上，如果以前在设置 › 命令行 点「添加」时把「下载」或桌面文件夹放进了 PATH，这一页现在会提示，并可以点「移出 PATH」。只有你点了才会改 PATH，magpie 命令照常可用。
 Documentations:
 - DocumentLabel: 快速上手
   DocumentUrl: https://usemagpie.ai/docs/zh/start
