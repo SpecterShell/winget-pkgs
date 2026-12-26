@@ -1,0 +1,19 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Moonframe.Moonframe
+PackageVersion: 1.11.43
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Moonframe-1.11.43-x86_64-pc-windows-msvc\moonframe.exe
+Commands:
+- moonframe
+ReleaseDate: 2026-12-26
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/moonframehq/moonframe/releases/download/v1.11.43/Moonframe-1.11.43-x86_64-pc-windows-msvc.zip
+  InstallerSha256: C0EFE59E38520DB4055109FDFF19DBCD0AACAF9473411BF1FA443EC9ACED774F
+ManifestType: installer
+ManifestVersion: 1.28.0
