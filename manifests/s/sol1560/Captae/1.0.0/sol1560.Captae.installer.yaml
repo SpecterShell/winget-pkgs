@@ -1,0 +1,17 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: sol1560.Captae
+PackageVersion: 1.0.0
+InstallerType: nullsoft
+Scope: user
+ProductCode: Captae
+ReleaseDate: 2026-12-26
+InstallationMetadata:
+  DefaultInstallLocation: '%LocalAppData%\Captae'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sol1560/Captae/releases/download/v1.0.0/Captae_1.0.0_x64-setup.exe
+  InstallerSha256: 8468E16566859C249558EE30F20804C68339063FB174311150E53CB3A46B7C51
+ManifestType: installer
+ManifestVersion: 1.28.0
