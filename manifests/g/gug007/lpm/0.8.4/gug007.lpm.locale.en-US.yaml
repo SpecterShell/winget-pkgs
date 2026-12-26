@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: gug007.lpm
-PackageVersion: 0.8.3
+PackageVersion: 0.8.4
 PackageLocale: en-US
 Publisher: gug007
 PublisherUrl: https://github.com/gug007
@@ -39,8 +39,8 @@ Tags:
 - multi-agent
 - programming
 - worktree
-ReleaseNotes: Choose video quality and re-render videos, clean up disk space folder by folder with forecasts, including old Cargo builds, and switching a project’s Claude account moves its copies’ open tabs too. Fixed stale Claude limits after account switches.
-ReleaseNotesUrl: https://github.com/gug007/lpm/releases/tag/v0.8.3
+ReleaseNotes: Videos in the gallery fall back to a still image when they have no thumbnail, and the gallery grid is smoother.
+ReleaseNotesUrl: https://github.com/gug007/lpm/releases/tag/v0.8.4
 Documentations:
 - DocumentLabel: Documentation
   DocumentUrl: https://lpm.cx/docs
