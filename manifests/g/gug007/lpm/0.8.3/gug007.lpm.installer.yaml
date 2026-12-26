@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: gug007.lpm
-PackageVersion: 0.8.2
+PackageVersion: 0.8.3
 InstallerType: nullsoft
 Scope: user
 Protocols:
@@ -16,7 +16,7 @@ InstallationMetadata:
   DefaultInstallLocation: '%LocalAppData%\lpm'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/gug007/lpm/releases/download/v0.8.2/lpm-desktop-windows-amd64-setup.exe
-  InstallerSha256: 1205B0846A971090B6936CBC71EEC9C25F312773547E228AD7286AA5C3A40979
+  InstallerUrl: https://github.com/gug007/lpm/releases/download/v0.8.3/lpm-desktop-windows-amd64-setup.exe
+  InstallerSha256: 388EE166E6BDBDA67AEBA0ADC583D0F2F3ADDFA0BA5176B9CE6E188148704D3C
 ManifestType: installer
 ManifestVersion: 1.28.0
