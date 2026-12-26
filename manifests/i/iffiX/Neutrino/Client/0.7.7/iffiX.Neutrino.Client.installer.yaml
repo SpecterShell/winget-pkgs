@@ -1,0 +1,21 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: iffiX.Neutrino.Client
+PackageVersion: 0.7.7
+InstallerType: wix
+Scope: machine
+InstallerSwitches:
+  InstallLocation: INSTALLFOLDER="<INSTALLPATH>"
+Commands:
+- nclient
+ProductCode: '{5FF52D47-F9C2-40B9-9AAA-B42B33AFFDB1}'
+ReleaseDate: 2026-12-26
+AppsAndFeaturesEntries:
+- UpgradeCode: '{0221A508-0A7E-4CFE-B517-B901D9318962}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/iffiX/neutrino/releases/download/v0.7.7/neutrino-client-0.7.7-windows-amd64.msi
+  InstallerSha256: 6A64F57084245F09DFB05164C6A4659997676E4E68E86A6B538F47B0B45D8C46
+ManifestType: installer
+ManifestVersion: 1.28.0
