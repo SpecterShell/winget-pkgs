@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: algoprog.Hydor
-PackageVersion: 0.166.1
+PackageVersion: 0.166.2
 PackageLocale: en-US
 Publisher: Hydor Devs
 PublisherUrl: https://hydor.app/
@@ -35,12 +35,13 @@ Tags:
 - multi-agent
 - programming
 ReleaseNotes: |-
-  The sessions sidebar shows every project, not only the ones you used lately.
-  - A project whose sessions are all older used to be missing from Projects in the sidebar. It now shows there with its newest sessions, however old they are.
-  - A project with no sessions yet shows too. Open its group and click Start a session, or drag a session onto its heading.
-  - When all of a project’s sessions are pinned, snoozed or archived, its group says so and opens the project’s details.
-  - The project used last still comes first, until you drag them into an order of your own. While you filter the list by agent or by Runs on, only the projects with a match or with folders of their own show.
-ReleaseNotesUrl: https://github.com/algoprog/hydor/releases/tag/v0.166.1
+  An agent program’s update that is cut short no longer breaks signing in, and PDFs are sharp on a Mac.
+  - Quitting the app or losing power while Claude Code was updating could leave it unable to start. Sign in then failed without a reason, sessions said “spawn claude EACCES”, and every later update of Claude Code and Codex stopped with “ENOTEMPTY: directory not empty”. The new version is now made beside the one in use and takes its place only once it works.
+  - If this happened to you, this version puts it right by itself: it installs the broken program again when the app starts, when you sign in or when a session needs it.
+  - When Claude Code can’t be started, Settings → Accounts says so. It used to ask whether you are behind a proxy.
+  - On a Mac without Poppler, PDF pages looked blurred in Files, beside a conversation and in Fill & sign. They are now drawn at your screen’s full resolution, by the same part of macOS that Preview uses.
+  - PDF pages also stay sharp when you zoom in further on a high-resolution screen, on every system.
+ReleaseNotesUrl: https://github.com/algoprog/hydor/releases/tag/v0.166.2
 Documentations:
 - DocumentLabel: Docs
   DocumentUrl: https://hydor.app/docs/
