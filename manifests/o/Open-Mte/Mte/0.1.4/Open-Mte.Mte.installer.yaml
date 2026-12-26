@@ -1,0 +1,15 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Open-Mte.Mte
+PackageVersion: 0.1.4
+InstallerType: nullsoft
+Scope: user
+ProductCode: com.example.mte
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Open-Mte/Mte/releases/download/v0.1.4/mte-setup-0.1.4-amd64.exe
+  InstallerSha256: C5D8B96B1158DA36F3DB478C52C9DA42741B8E1DDF59A52B147F9F66F25D2696
+ManifestType: installer
+ManifestVersion: 1.28.0

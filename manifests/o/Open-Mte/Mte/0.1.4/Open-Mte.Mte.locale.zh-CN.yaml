@@ -1,0 +1,34 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+
+PackageIdentifier: Open-Mte.Mte
+PackageVersion: 0.1.4
+PackageLocale: zh-CN
+ShortDescription: 一款轻量、响应迅速的原生代码编辑器，集成 Git 和终端。
+Description: |-
+  MTE 是一款基于 Go 和 MyGo 构建的轻量、响应迅速的原生代码编辑器，无需 Node.js 或 WebView。
+
+  主要特性：
+  - 目录按需加载，路径索引和工作区搜索在后台运行。
+  - 支持分栏编辑，各栏共享内容和撤销历史，独立保留选区与滚动位置。
+  - 支持语法高亮、多光标、括号配对、折叠、自动换行、代码缩略图、补全与代码片段。
+  - 支持快速打开、面包屑、文件大纲、同名声明查找与跨文件查找替换预览。
+  - 内置本地历史、Markdown 与图片预览、集成多会话终端以及 Git 操作、差异对比与合并冲突解决。
+Tags:
+- git
+- 代码
+- 代码编辑器
+- 文本编辑器
+- 终端
+- 编程
+- 编辑器
+ReleaseNotes: |-
+  新增
+  - 支持跨平台 mte 命令行工具与 PATH 安装/卸载，支持快速打开文件或目录、行列定位、双文件对比、新开/复用窗口、等待关闭与标准输入。
+  - 支持系统右键菜单集成与常见代码、文档和文件夹的默认打开方式关联。
+  - 引入工作区信任（Workspace Trust）机制，支持受限模式状态栏提示、信任管理弹窗与多窗口状态同步。
+  修复
+  - 加固工作区安全边界：在未信任工作区拦截自动启动 LSP 与项目格式化配置，校验 LSP 工作区编辑与受限文件读取路径，限制 Git 本地危险配置、链接协议及 Markdown 远程图片/光栅图解码上限。
+  - 修复停靠在编辑器区域的面板标签页在重启恢复会话时无法正常还原的问题。
+ManifestType: locale
+ManifestVersion: 1.28.0
