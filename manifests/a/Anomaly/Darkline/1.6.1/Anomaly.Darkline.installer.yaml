@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Anomaly.Darkline
-PackageVersion: 1.6.0
+PackageVersion: 1.6.1
 InstallerType: exe
 Scope: user
 InstallModes:
@@ -22,10 +22,10 @@ ProductCode: anomaly.darkline
 ReleaseDate: 2026-12-26
 Installers:
 - Architecture: x64
-  InstallerUrl: https://anoma.ly/release/darkline/files/4392316edb003b58e6f7d6651d19fa13e9a01b3cc3bff74af6db6b57c2364b3c/darkline-setup-1.6.0-windows-x64.exe
-  InstallerSha256: 4392316EDB003B58E6F7D6651D19FA13E9A01B3CC3BFF74AF6DB6B57C2364B3C
+  InstallerUrl: https://anoma.ly/release/darkline/files/117f1011c59acd7ae0bd985bd01fe6620d900054f8287c84cf0a2b1cc2d0f752/darkline-setup-1.6.1-windows-x64.exe
+  InstallerSha256: 117F1011C59ACD7AE0BD985BD01FE6620D900054F8287C84CF0A2B1CC2D0F752
 - Architecture: arm64
-  InstallerUrl: https://anoma.ly/release/darkline/files/8fc4f6f2e31aecfdd7f089f07273adb30a1a75efd074d34d7339debbce3b5c01/darkline-setup-1.6.0-windows-arm64.exe
-  InstallerSha256: 8FC4F6F2E31AECFDD7F089F07273ADB30A1A75EFD074D34D7339DEBBCE3B5C01
+  InstallerUrl: https://anoma.ly/release/darkline/files/186d0104da4fb949c567d13374aa94d9c4ca49746633d9b5f1160f59857dbcb9/darkline-setup-1.6.1-windows-arm64.exe
+  InstallerSha256: 186D0104DA4FB949C567D13374AA94D9C4CA49746633D9B5F1160F59857DBCB9
 ManifestType: installer
 ManifestVersion: 1.28.0
