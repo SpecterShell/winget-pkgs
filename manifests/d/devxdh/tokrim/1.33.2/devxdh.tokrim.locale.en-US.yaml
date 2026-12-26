@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: devxdh.tokrim
-PackageVersion: 1.33.0
+PackageVersion: 1.33.2
 PackageLocale: en-US
 Publisher: devxdh
 PublisherUrl: https://github.com/devxdh
@@ -29,13 +29,13 @@ Tags:
 - terminal
 - token-optimization
 ReleaseNotes: |-
-  1.33.0 (2026-12-26)
-  Features
-  - hooks: add silent antigravity post-tool compaction, edit-invalidated dedup, and hard json/diff caps (#184) (90cd0cb)
+  1.33.2 (2026-12-26)
+  Bug Fixes
+  - agy,diff: rescue prefixed truncation banners and cap diffs at 9kb (#188) (afbe391)
   What's Changed
-  - feat(hooks): add silent antigravity post-tool compaction, edit-invalidated dedup, and hard json/diff caps by @devxdh in https://github.com/devxdh/tokrim/pull/184
-  - chore(main): release 1.33.0 by @devxdh in https://github.com/devxdh/tokrim/pull/185
-  Full Changelog: https://github.com/devxdh/tokrim/compare/v1.32.1...v1.33.0
-ReleaseNotesUrl: https://github.com/devxdh/tokrim/releases/tag/v1.33.0
+  - fix(agy,diff): rescue prefixed truncation banners and cap diffs at 9kb by @devxdh in https://github.com/devxdh/tokrim/pull/188
+  - chore(main): release 1.33.2 by @devxdh in https://github.com/devxdh/tokrim/pull/189
+  Full Changelog: https://github.com/devxdh/tokrim/compare/v1.33.1...v1.33.2
+ReleaseNotesUrl: https://github.com/devxdh/tokrim/releases/tag/v1.33.2
 ManifestType: defaultLocale
 ManifestVersion: 1.28.0
