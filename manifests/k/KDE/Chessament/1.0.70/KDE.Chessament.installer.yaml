@@ -6,18 +6,18 @@ PackageVersion: 1.0.70
 InstallerType: nullsoft
 UpgradeBehavior: install
 ProductCode: Chessament
-ReleaseDate: 2026-12-25
+ReleaseDate: 2026-12-26
 Installers:
 - Architecture: x64
   Scope: user
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/chessament/master/windows/chessament-master-1059-windows-cl-msvc2026-x86_64.exe
-  InstallerSha256: C1C15127834B8D4BCFCC5727F831589800E76233F4899B61951572F65C42E48F
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/chessament/master/windows/chessament-master-1061-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: CF0813B463AC889ED1886B281903473C7094A70B96A75CA7B1BA70CA73B70E49
   InstallerSwitches:
     Custom: /CurrentUser
 - Architecture: x64
   Scope: machine
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/chessament/master/windows/chessament-master-1059-windows-cl-msvc2026-x86_64.exe
-  InstallerSha256: C1C15127834B8D4BCFCC5727F831589800E76233F4899B61951572F65C42E48F
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/chessament/master/windows/chessament-master-1061-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: CF0813B463AC889ED1886B281903473C7094A70B96A75CA7B1BA70CA73B70E49
   InstallerSwitches:
     Custom: /AllUsers
 ManifestType: installer
