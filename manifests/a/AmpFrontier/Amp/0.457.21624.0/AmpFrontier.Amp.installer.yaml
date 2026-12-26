@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: AmpFrontier.Amp
-PackageVersion: 0.457.21504.0
+PackageVersion: 0.457.21624.0
 Platform:
 - Windows.Desktop
 MinimumOSVersion: 10.0.17763.0
@@ -18,12 +18,12 @@ RestrictedCapabilities:
 ReleaseDate: 2026-12-26
 Installers:
 - Architecture: x64
-  InstallerUrl: https://static.ampcode.com/windows/29971456/Amp-x64.msix
-  InstallerSha256: 5296BC6605D996DC124B25C69691BF9D9177672451A32AEB1827042BF9A37202
-  SignatureSha256: E4C2DD4CC326A310CA02E4AE0ACADC720A67BCEF430D37AAFE5D72AD6FF78DF6
+  InstallerUrl: https://static.ampcode.com/windows/29971576/Amp-x64.msix
+  InstallerSha256: 81ED4CE5125D8963D85CE3A2E1D018EFEDE2CE4EB2B3DE8046D9D0FE7302C921
+  SignatureSha256: 37EA99F5EB5294139AC9BDAB775C9F061D9F11762E6FCD866F79F62AA9929654
 - Architecture: arm64
-  InstallerUrl: https://static.ampcode.com/windows/29971456/Amp-arm64.msix
-  InstallerSha256: 29DD7077C29CDBA4C88336EDAEAAD4887AA3AE8CB55960F7D4055BEA9DE3B4D2
-  SignatureSha256: 2EC863009C4A324FD9DAB8A7F6E71B73FCF376A0F54F0365DE09B3DB79D7792B
+  InstallerUrl: https://static.ampcode.com/windows/29971576/Amp-arm64.msix
+  InstallerSha256: 94F7CDE5B66C8F9ECB53EF360A347ABBD0BE408006C367B659DBFC546D3940BD
+  SignatureSha256: 8A4B376914A8D363D6C627F81311090A473C6F226BAF2AEC1CA31BADB308AF3E
 ManifestType: installer
 ManifestVersion: 1.28.0
